@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>رفيق العمرة | معاينة الـ Navbar</title>
+
+  <!--
+    ============================================================
+    صفحة معاينة + نموذج للاستخدام. انسخ الأسطر المعلّمة (①②③)
+    إلى أي صفحة من صفحات المشروع. لا تغيّر أي شيء آخر فيها.
+    ============================================================
+  -->
+
+  <!-- ① داخل <head>: ملف التنسيق (عدّل المسار حسب مكان الملف) -->
+  <link rel="stylesheet" href="nav.css">
+
+  <style>
+    /* تنسيق صفحة المعاينة فقط — لا تنسخه */
+    body { margin: 0; font-family: "Segoe UI", Tahoma, sans-serif; background: #F8F5EF; color: #0B172A; }
+    .demo-hero {
+      min-height: 80vh; display: flex; flex-direction: column; justify-content: center;
+      padding: 120px 8vw 60px;
+      background: linear-gradient(160deg, #12304A 0%, #5d8fb8 55%, #cfe3f2 100%);
+      color: #F8F5EF;
+    }
+    .demo-hero h1 { margin: 0 0 8px; font-size: clamp(34px, 6vw, 64px); }
+    .demo-hero h1 span { color: #D9AD70; }
+    .demo-hero p { margin: 0; font-size: 18px; }
+    .demo-section { padding: 60px 8vw; }
+  </style>
+</head>
+<body>
+
+  <!-- ② أول شيء داخل <body>: مكان ظهور الـ Navbar
+       (اختياري) data-active="faq"  لتحديد الصفحة الحالية يدوياً
+       (اختياري) data-spacer="true" لإضافة فراغ أسفل الـ Navbar في الصفحات التي لا تبدأ بصورة Hero -->
+  <div id="rafiq-nav-root"></div>
+
+  <section class="demo-hero">
+    <h1>رحلتك إلى <span>بيت الله الحرام</span></h1>
+    <p>احجز رحلتك، وقارن الأسعار، واستعد لكل خطوة بكل سهولة وراحة.</p>
+  </section>
+
+  <section class="demo-section">
+    <p>مرّر الصفحة لاختبار الشريط الثابت، وصغّر نافذة المتصفح لاختبار قائمة الموبايل.</p>
+  </section>
+  <section class="demo-section" style="min-height:60vh"></section>
+
+  <!-- ③ آخر <body>: ملف الجافاسكربت (عدّل المسار حسب مكان الملف) -->
+  <script src="nav.js"></script>
+</body>
+</html>

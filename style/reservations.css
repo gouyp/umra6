@@ -1,0 +1,103 @@
+:root {
+    --dark: #0F172A;
+    --gold: #D4A359;
+    --bg: #F8FAFC;
+    --card: #FFFFFF;
+    --text: #0F172A;
+    --muted: #64748B;
+    --border: #E2E8F0;
+}
+body.dark-mode {
+    --bg: #0B1120;
+    --card: #1E293B;
+    --text: #F8FAFC;
+    --border: #334155;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+}
+html {
+    direction: rtl;
+}
+body {
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    text-align: right;
+}
+.main-content {
+    width: 100%;
+    padding: 2rem;
+    text-align: right;
+}
+.header-title {
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+    border-right: 4px solid var(--gold);
+    padding-right: 12px;
+    text-align: right;
+}
+.controls-bar {
+    background: var(--card);
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+.search-input {
+    flex: 1;
+    min-width: 220px;
+    padding: 0.7rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text);
+    outline: none;
+    text-align: right;
+}
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.5rem;
+}
+.filter-btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    cursor: pointer;
+    font-weight: 600;
+}
+.filter-btn.active {
+    background: var(--dark);
+    color: #fff;
+    border-color: var(--dark);
+}
+#bookings-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+    justify-items: stretch;
+}
+#bookings-list > div, .booking-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.2rem;
+    text-align: right;
+}
+@media (max-width: 768px) {
+    .main-content {
+        padding: 1rem;
+    }
+}

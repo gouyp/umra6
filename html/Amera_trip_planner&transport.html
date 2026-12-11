@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+    <meta charset="UTF-8">
+    <title>مخطط الرحلات والمواصلات</title>
+    
+<link rel="stylesheet" href="../style/amera.css">
+ <script src="../nav.js"></script>
+ <link rel="stylesheet" href="../style/nav.css">
+</head>
+<body>
+<!-- داخل <head> -->
+
+<!-- أول شيء داخل <body> -->
+<div id="rafiq-nav-root"></div>
+
+<!-- آخر <body> -->
+<script src="../js/nav.js"></script>
+
+<link rel="stylesheet" href="../style/nav.css">
+<script src="../js/nav.js" defer></script>
+  
+
+ 
+<p>أهلاً بيك في مخطط الرحلات! نظّم رحلتك واستمتع بوقتك.</p>
+
+<hr>
+
+<h2>معلومات الرحلة</h2>
+
+<form>
+    <label>اسم المسافر:</label>
+    <input type="text" placeholder="اكتب اسمك">
+    <br><br>
+
+    <label>الوجهة:</label>
+    <input type="text" placeholder="اكتب وجهتك">
+    <br><br>
+
+    <label>تاريخ الوصول:</label>
+    <input type="date">
+    <br><br>
+
+    <label>تاريخ المغادرة:</label>
+    <input type="date">
+    <br><br>
+
+    <label>وقت الوصول:</label>
+    <input type="time">
+    <br><br>
+
+    <label>وقت المغادرة:</label>
+    <input type="time">
+    <br><br>
+
+    <label>وسيلة المواصلات:</label>
+
+    <select>
+        <option>أتوبيس</option>
+        <option>قطار</option>
+        <option>طائرة</option>
+        <option>سيارة</option>
+    </select>
+
+    <br><br>
+
+    <label>اسم الفندق:</label>
+    <input type="text" placeholder="اكتب اسم الفندق">
+
+    <br><br>
+
+    <button type="button" onclick="alert('تم عرض بيانات رحلتك!')">
+        اعرض رحلتي
+    </button>
+
+</form>
+
+<hr>
+
+<h2>جدول الرحلة اليومي</h2>
+
+<table border="1">
+
+    <tr>
+        <th>اليوم</th>
+        <th>النشاط</th>
+        <th>الوقت</th>
+    </tr>
+
+    <tr>
+        <td>اليوم الأول</td>
+        <td>الوصول وتسجيل الدخول في الفندق</td>
+        <td>10 صباحاً</td>
+    </tr>
+
+    <tr>
+        <td>اليوم الثاني</td>
+        <td>جولة في المدينة</td>
+        <td>12 ظهراً</td>
+    </tr>
+
+    <tr>
+        <td>اليوم الثالث</td>
+        <td>زيارة المعالم السياحية</td>
+        <td>9 صباحاً</td>
+    </tr>
+
+</table>
+
+<hr>
+
+<h2>تفاصيل المواصلات</h2>
+
+<ul>
+    <li>من المطار إلى الفندق</li>
+    <li>من الفندق إلى الأماكن السياحية</li>
+    <li>من الفندق إلى المطار</li>
+</ul>
+
+<hr>
+
+<p>نتمنى لك رحلة سعيدة! ❤️</p>
+
+<script src="../js/trip_planer.js"></script>
+
+</body></html>

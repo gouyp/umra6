@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B172A">
+
+    <title>رفيق العمرة | رحلتك إلى بيت الله</title>
+    
+    <link rel="stylesheet" href="../style/home_bage.css">
+    <link rel="stylesheet" href="../style/nav.css">
+</head>
+
+<body>
+  
+    <!-- داخل <head> -->
+
+<!-- أول شيء داخل <body> -->
+<div id="rafiq-nav-root"></div>
+
+<!-- آخر <body> -->
+<script src="../js/nav.js"></script>
+
+<link rel="stylesheet" href="../style/nav.css">
+<script src="../js/nav.js" defer></script>
+
+  
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-text">
+
+                    <span class="hero-label">أهلاً بك في رفيق العمرة</span>
+
+                    <h1>
+                        رحلتك إلى
+                        <span>بيت الله الحرام</span>
+                    </h1>
+
+                    <p>
+                        احجز رحلتك، وقارن الأسعار، واستعد لكل خطوة
+                        بكل سهولة وراحة.
+                    </p>
+
+                    <a href="./sara_flights.html" class="main-btn">
+                        ابدأ التخطيط لعمرتك ←
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- SEARCH -->
+            <form class="search-bar" action="trips.html" method="GET">
+
+                <div class="search-field">
+                    <label for="destination">الوجهة</label>
+
+                    <select id="destination" name="destination" required>
+                        <option value="">اختر الوجهة</option>
+                        <option value="مكة المكرمة">مكة المكرمة</option>
+                        <option value="المدينة المنورة">المدينة المنورة</option>
+                        <option value="مكة والمدينة">مكة والمدينة</option>
+                    </select>
+                </div>
+
+                <div class="search-field">
+                    <label for="travel-date">تاريخ السفر</label>
+                    <input type="date" id="travel-date" name="date" required>
+                </div>
+
+                <div class="search-field">
+                    <label for="travelers">عدد الأشخاص</label>
+
+                    <select id="travelers" name="travelers">
+                        <option value="1">شخص واحد</option>
+                        <option value="2">شخصان</option>
+                        <option value="3">3 أشخاص</option>
+                        <option value="4">4 أشخاص</option>
+                        <option value="5">5 أشخاص أو أكثر</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="search-btn">
+                    بحث عن الرحلات
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- SERVICES -->
+        <section class="section">
+
+            <div class="section-title">
+                <span>خدماتنا</span>
+                <h2>كل ما تحتاجه لرحلة عمرة سهلة</h2>
+                <p>كل خدمات رحلتك في مكان واحد.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-icon">✈</div>
+                    <h3>الرحلات</h3>
+                    <p>رحلات متنوعة ومميزة.</p>
+                    <a href="trips.html">عرض الرحلات ←</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3>الفنادق</h3>
+                    <p>خيارات إقامة تناسب ميزانيتك.</p>
+                    <a href="hotels.html">عرض الفنادق ←</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📖</div>
+                    <h3>مناسك العمرة</h3>
+                    <p>تعرف على خطوات أداء مناسك العمرة.</p>
+                    <a href="umra.html">عرض المناسك ←</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- UMRAH LIVE SERVICES -->
+        <section class="section live-services" id="live-services">
+
+            <div class="section-title">
+                <span>رفيقك في كل وقت</span>
+                <h2>خدمات تهمك أثناء رحلتك</h2>
+                <p>معلومات مهمة تساعدك على قضاء رحلة أكثر راحة واطمئنانًا.</p>
+            </div>
+
+            <div class="live-services-grid">
+
+                <!-- PRAYER TIMES -->
+                <article class="live-card prayer-card">
+
+                    <div class="live-card-image">
+                        <img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=1000&q=85" alt="المسجد الحرام في مكة المكرمة" loading="lazy">
+                        <span class="live-card-tag">عبادتك أولويتنا</span>
+                        <span class="live-card-number">01</span>
+                    </div>
+
+                    <div class="live-card-content">
+
+                        <div class="live-card-heading">
+                            <div>
+                                <span class="live-card-kicker">PRAYER TIMES</span>
+                                <h3>مواقيت الصلاة</h3>
+                            </div>
+                            <span class="live-card-symbol">◷</span>
+                        </div>
+
+                        <p class="live-card-description">
+                            تابع مواقيت الصلاة في مكة المكرمة والمدينة المنورة.
+                        </p>
+
+                        <label class="live-select-label" for="prayer-city">اختر المدينة</label>
+
+                        <select id="prayer-city" class="live-select">
+                            <option value="makkah">مكة المكرمة</option>
+                            <option value="madinah">المدينة المنورة</option>
+                        </select>
+
+                        <div class="prayer-status" id="prayer-status" aria-live="polite">
+                            جاري تحميل مواقيت الصلاة...
+                        </div>
+
+                        <div class="prayer-times-grid" id="prayer-times">
+                            <div><span>الفجر</span><strong>--:--</strong></div>
+                            <div><span>الشروق</span><strong>--:--</strong></div>
+                            <div><span>الظهر</span><strong>--:--</strong></div>
+                            <div><span>العصر</span><strong>--:--</strong></div>
+                            <div><span>المغرب</span><strong>--:--</strong></div>
+                            <div><span>العشاء</span><strong>--:--</strong></div>
+                        </div>
+
+                        <div class="next-prayer" id="next-prayer">
+                            سيظهر موعد الصلاة القادمة هنا
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- WEATHER -->
+                <article class="live-card weather-card">
+
+                    <div class="live-card-image">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="سماء صافية وأجواء مشمسة" loading="lazy">
+                        <span class="live-card-tag">كن مستعدًا للأجواء</span>
+                        <span class="live-card-number">02</span>
+                    </div>
+
+                    <div class="live-card-content">
+
+                        <div class="live-card-heading">
+                            <div>
+                                <span class="live-card-kicker">HOLY CITIES WEATHER</span>
+                                <h3>طقس الحرمين</h3>
+                            </div>
+                            <span class="live-card-symbol">☼</span>
+                        </div>
+
+                        <p class="live-card-description">
+                            اطّلع على حالة الطقس ودرجة الحرارة في مكة والمدينة.
+                        </p>
+
+                        <div class="weather-cities" id="weather-cities">
+
+                            <div class="weather-city" data-city="makkah">
+                                <span class="weather-city-name">مكة المكرمة</span>
+                                <strong class="weather-temperature">--°</strong>
+                                <span class="weather-condition">جاري تحميل الطقس</span>
+                                <span class="weather-extra">الرطوبة: --% · المحسوسة: --°</span>
+                            </div>
+
+                            <div class="weather-city" data-city="madinah">
+                                <span class="weather-city-name">المدينة المنورة</span>
+                                <strong class="weather-temperature">--°</strong>
+                                <span class="weather-condition">جاري تحميل الطقس</span>
+                                <span class="weather-extra">الرطوبة: --% · المحسوسة: --°</span>
+                            </div>
+
+                        </div>
+
+                        <div class="weather-updated" id="weather-updated">
+                            يتم تحديث البيانات من خدمة الطقس
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- EMERGENCY -->
+                <article class="live-card emergency-card">
+
+                    <div class="live-card-image">
+                        <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=1000&q=85" alt="مستلزمات الإسعافات الأولية" loading="lazy">
+                        <span class="live-card-tag">سلامتك تهمنا</span>
+                        <span class="live-card-number">03</span>
+                    </div>
+
+                    <div class="live-card-content">
+
+                        <div class="live-card-heading">
+                            <div>
+                                <span class="live-card-kicker">EMERGENCY ASSISTANCE</span>
+                                <h3>أدوات الطوارئ</h3>
+                            </div>
+                            <span class="live-card-symbol">✚</span>
+                        </div>
+
+                        <p class="live-card-description">
+                            احتفظ بأرقام الجهات المهمة لتصل إلى المساعدة عند الحاجة.
+                        </p>
+
+                        <div class="emergency-list">
+
+                            <a href="tel:997" class="emergency-item">
+                                <span><b>997</b><small>الإسعاف</small></span>
+                                <i>اتصال</i>
+                            </a>
+
+                            <a href="tel:999" class="emergency-item">
+                                <span><b>999</b><small>الشرطة</small></span>
+                                <i>اتصال</i>
+                            </a>
+
+                            <a href="tel:998" class="emergency-item">
+                                <span><b>998</b><small>الدفاع المدني</small></span>
+                                <i>اتصال</i>
+                            </a>
+
+                            <a href="tel:937" class="emergency-item">
+                                <span><b>937</b><small>وزارة الصحة</small></span>
+                                <i>اتصال</i>
+                            </a>
+
+                        </div>
+
+                        <p class="emergency-note">
+                            الأرقام مخصصة للاستخدام داخل المملكة العربية السعودية.
+                        </p>
+
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="section features">
+
+            <div class="section-title">
+                <span>لماذا رفيق العمرة؟</span>
+                <h2>خدماتنا المميزة</h2>
+            </div>
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h3>الحجز السهل</h3>
+                    <p>خطوات بسيطة وواضحة.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">ر.س</div>
+                    <h3>أسعار متنوعة</h3>
+                    <p>خيارات تناسب ميزانيتك.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📖</div>
+                    <h3>مناسك العمرة</h3>
+                    <p>دليل مبسط يساعدك على أداء مناسك العمرة.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">✈</div>
+                    <h3>قائمة التجهيزات</h3>
+                    <p>استعد لرحلتك بسهولة.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about">
+
+            <div class="about-image">
+                <img src="../medea/img/you.jpeg" alt="رفيق العمرة">
+            </div>
+
+            <div class="about-content">
+
+                <span class="about-label">من نحن</span>
+
+                <h2>نبذة عن موقع رفيق العمرة</h2>
+
+                <p>
+                    رفيق العمرة هو موقع إلكتروني يساعدك في التخطيط
+                    لرحلة العمرة بطريقة سهلة ومنظمة.
+                </p>
+
+                <p>
+                    يوفر لك معلومات عن الرحلات والفنادق، ودليلًا
+                    مبسطًا للمناسك، وقائمة بالتجهيزات التي تحتاج
+                    إليها قبل السفر.
+                </p>
+
+                <p>
+                    هدفنا أن نجعل رحلة عمرتك أكثر سهولة وراحة،
+                    وأن تجد أهم المعلومات في مكان واحد.
+                </p>
+
+                <a href="./login.html">ابدأ الآن ←</a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PROFESSIONAL FOOTER -->
+    <footer class="footer-wrapper">
+
+        <div class="footer">
+
+            <div class="footer-container">
+
+                <!-- ABOUT -->
+                <div class="footer-about">
+
+                    <h2>رفيق العمرة</h2>
+
+                    <p>
+                        رفيق العمرة هو دليلك الإلكتروني للتخطيط
+                        لرحلة العمرة بكل سهولة وراحة.
+                        نوفر لك معلومات عن الرحلات والفنادق،
+                        ودليل مناسك العمرة، وقائمة التجهيزات،
+                        لتكون رحلتك أكثر تنظيمًا واطمئنانًا.
+                    </p>
+
+                    <div class="footer-brand">
+                        <span>رحلتك المباركة تبدأ من هنا</span>
+                    </div>
+
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div class="footer-links">
+
+                    <h3>روابط سريعة</h3>
+
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="trips.html">الرحلات</a></li>
+                        <li><a href="hotels.html">الفنادق</a></li>
+                        <li><a href="guide.html">مناسك العمرة</a></li>
+                        <li><a href="schedule.html">جدول الرحلات</a></li>
+                        <li><a href="booking.html">حجز الطيران والفنادق</a></li>
+                        <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- SERVICES -->
+                <div class="footer-services">
+
+                    <h3>خدماتنا</h3>
+
+                    <ul>
+                        <li><a href="trips.html">حجز الرحلات</a></li>
+                        <li><a href="hotels.html">حجز الفنادق</a></li>
+                        <li><a href="guide.html">دليل مناسك العمرة</a></li>
+                        <li><a href="checklist.html">قائمة التجهيزات</a></li>
+                        <li><a href="profile.html">الملف الشخصي</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- CONTACT -->
+                <div class="footer-contact">
+
+                    <h3>تواصل معنا</h3>
+
+                    <p>
+                        للاستفسار عن الرحلات والحجوزات،
+                        يسعدنا التواصل معك عبر واتساب.
+                    </p>
+
+                    <a href="https://wa.me/201223579557" target="_blank" rel="noopener noreferrer"
+                        class="whatsapp-link">
+
+                        <svg viewBox="0 0 32 32" aria-hidden="true">
+                            <path
+                                d="M16 .8A15 15 0 0 0 3.1 23.5L1 31l7.7-2A15.1 15.1 0 1 0 16 .8Zm0 27.5c-2.3 0-4.5-.6-6.4-1.8l-.5-.3-4.5 1.2 1.2-4.4-.3-.5A12.4 12.4 0 1 1 16 28.3Zm6.8-9.3c-.4-.2-2.1-1-2.5-1.1-.3-.1-.6-.2-.8.2-.3.4-.9 1.1-1.1 1.3-.2.2-.4.3-.8.1-.4-.2-1.5-.6-2.9-1.8-1.1-1-1.8-2.1-2-2.5-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.3-.6.1-.2 0-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 3s1.2 3.5 1.4 3.7c.2.3 2.4 3.7 5.8 5.1.8.3 1.4.5 1.9.7.8.2 1.5.2 2 .1.6-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.2-.3-.3-.7-.5Z" />
+                        </svg>
+
+                        <span class="phone-number">01223579557</span>
+
+                    </a>
+
+                    <a href="https://wa.me/201010289504" target="_blank" rel="noopener noreferrer"
+                        class="whatsapp-link">
+
+                        <svg viewBox="0 0 32 32" aria-hidden="true">
+                            <path
+                                d="M16 .8A15 15 0 0 0 3.1 23.5L1 31l7.7-2A15.1 15.1 0 1 0 16 .8Zm0 27.5c-2.3 0-4.5-.6-6.4-1.8l-.5-.3-4.5 1.2 1.2-4.4-.3-.5A12.4 12.4 0 1 1 16 28.3Zm6.8-9.3c-.4-.2-2.1-1-2.5-1.1-.3-.1-.6-.2-.8.2-.3.4-.9 1.1-1.1 1.3-.2.2-.4.3-.8.1-.4-.2-1.5-.6-2.9-1.8-1.1-1-1.8-2.1-2-2.5-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.3-.6.1-.2 0-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 3s1.2 3.5 1.4 3.7c.2.3 2.4 3.7 5.8 5.1.8.3 1.4.5 1.9.7.8.2 1.5.2 2 .1.6-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.2-.3-.3-.7-.5Z" />
+                        </svg>
+
+                        <span class="phone-number">01010289504</span>
+
+                    </a>
+
+                    <span class="contact-caption">
+                        <span>✦</span> نحن هنا لمساعدتك
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+
+                <p>
+                    جميع الحقوق محفوظة © 2026
+                    <span>رفيق العمرة</span>
+                </p>
+
+                <p>
+                    رفيقك في كل خطوة من رحلتك المباركة 🤍
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>

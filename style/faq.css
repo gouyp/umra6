@@ -1,0 +1,237 @@
+/* ==========================================================
+   faq.css — صفحة "الأسئلة الشائعة" | رفيق العمرة
+   المسؤول: يوسف عبدالنبي
+   ========================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap");
+
+
+
+
+
+:root {
+  --navy: #0B172A;
+  --royal: #12304A;
+  --gold: #D9AD70;
+  --pearl: #F8F5EF;
+  --gray: #E5E7EB;
+}
+
+body {
+  margin: 0;
+  background: var(--pearl);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+
+/* ---------- 1) المتغيرات (الألوان والخطوط) ---------- */
+:root {
+  --navy: #0B172A;          /* Midnight Navy  – اللون الأساسي */
+  --royal: #12304A;         /* Deep Royal Blue */
+  --gold: #D9AD70;          /* Champagne Gold – الأزرار والتفاصيل */
+  --gold-dark: #C4964F;     /* درجة أغمق للذهبي */
+  --pearl: #F8F5EF;         /* Pearl White – خلفية الصفحات */
+  --gray: #E5E7EB;          /* Soft Gray */
+  --white: #FFFFFF;
+  --text: #2B3646;
+  --text-muted: #566174;
+
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(11, 23, 42, 0.08);
+
+  --font-heading: "Amiri", "Traditional Arabic", serif;
+  --font-body: "Cairo", "Segoe UI", Tahoma, sans-serif;
+}
+
+/* ---------- 2) الأساسيات ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--pearl);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.8;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--font-heading);
+  color: var(--navy);
+  line-height: 1.4;
+}
+
+p {
+  margin: 0;
+}
+
+.container {
+  width: min(100% - 2rem, 860px);
+  margin-inline: auto;
+  padding-block: 2.5rem 4rem;
+}
+
+/* ---------- 3) رأس الصفحة (Page Header) ---------- */
+.page-header {
+  padding: 3.5rem 1.5rem;
+  margin-bottom: 2.5rem;
+  text-align: center;
+  color: var(--pearl);
+  border-radius: 24px;
+  background:
+    repeating-linear-gradient(45deg, rgba(217, 173, 112, 0.08) 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(-45deg, rgba(217, 173, 112, 0.08) 0 1px, transparent 1px 28px),
+    linear-gradient(135deg, var(--navy), var(--royal));
+}
+
+.page-header h1 {
+  color: var(--pearl);
+  font-size: clamp(2.4rem, 6vw, 3.4rem);
+  font-weight: 700;
+}
+
+.page-header h1::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 3px;
+  margin: 0.9rem auto 0;
+  background-color: var(--gold);
+  border-radius: 2px;
+}
+
+.page-header p {
+  margin-top: 1rem;
+  color: var(--gray);
+  font-size: 1.1rem;
+}
+
+/* الـ h3 الموجود داخل <p> في الـ HTML: المتصفح بيسيب <p> فاضية، فبنخفيها */
+.page-header p:empty {
+  display: none;
+}
+
+.page-header h3 {
+  margin-top: 1rem;
+  color: var(--gray);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+/* ---------- 4) عناصر الأسئلة ---------- */
+.faq-item {
+  margin-bottom: 1rem;
+  overflow: hidden;
+  background-color: var(--white);
+  border: 1px solid var(--gray);
+  border-inline-start: 4px solid var(--gold);
+  border-radius: 10px;
+  transition: box-shadow 0.25s;
+}
+
+.faq-item:hover {
+  box-shadow: var(--shadow);
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.5rem;
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.6;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.faq-question:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: -3px;
+}
+
+.faq-answer p {
+  max-width: 75ch;
+  padding: 1.1rem 1.5rem 1.4rem;
+  color: var(--text-muted);
+  line-height: 2;
+  border-top: 1px solid var(--gray);
+}
+
+/* ---------- 5) وضع الأكورديون (يتفعّل لما الـ JS يضيف .accordion-ready) ----------
+   من غير الكلاس ده كل الإجابات بتفضل ظاهرة، فالصفحة تشتغل حتى من غير JavaScript. */
+.accordion-ready .faq-question {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* علامة + ذهبية تتحول إلى × عند الفتح */
+.accordion-ready .faq-question::after {
+  content: "+";
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  color: var(--navy);
+  font-family: var(--font-body);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+  background-color: var(--gold);
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.accordion-ready .faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+/* السؤال المفتوح */
+.accordion-ready .faq-item.active .faq-question {
+  color: var(--pearl);
+  background-color: var(--navy);
+}
+
+.accordion-ready .faq-item.active .faq-question::after {
+  transform: rotate(45deg);
+}
+
+.accordion-ready .faq-item.active .faq-answer {
+  max-height: 500px;
+}
+
+/* ---------- 6) التجاوب مع الموبايل ---------- */
+@media (max-width: 768px) {
+  .page-header {
+    padding: 2.5rem 1rem;
+    border-radius: 18px;
+  }
+
+  .faq-question {
+    padding: 1rem 1.1rem;
+    font-size: 1.2rem;
+  }
+
+  .faq-answer p {
+    padding: 1rem 1.1rem 1.2rem;
+  }
+}
+
+/* ---------- 7) احترام إعدادات تقليل الحركة ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

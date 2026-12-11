@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رفيق العمرة - الملف الشخصي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/profile.css">
+    <link rel="stylesheet" href="../style/nav.css">
+</head>
+<body>
+<!-- داخل <head> -->
+
+<!-- أول شيء داخل <body> -->
+<div id="rafiq-nav-root"></div>
+
+<!-- آخر <body> -->
+<script src="../js/nav.js"></script>
+
+<link rel="stylesheet" href="../style/nav.css">
+<script src="../js/nav.js" defer></script>
+
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+        <section id="profile" class="page-section active">
+            <h1 class="header-title">الملف الشخصي</h1>
+            <div class="profile-grid">
+
+                <div class="card user-avatar-card">
+                    <div class="avatar-container">
+                        <img src="" id="user-avatar" class="avatar-img" alt="الصورة الشخصية">
+                        <button type="button" class="avatar-edit-btn" id="avatarEditBtn" title="تغيير الصورة">
+                            <i class="fa-solid fa-camera"></i>
+                        </button>
+                    </div>
+                    <h2 id="profile-name-display"></h2>
+                    <div class="user-id-badge">
+                        <i class="fa-solid fa-id-card"></i> ID: <span id="info-id-badge"></span>
+                        <button type="button" class="regen-id-btn" id="regenIdBtn" title="توليد كود جديد">
+                            <i class="fa-solid fa-rotate"></i> جديد
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>البيانات الشخصية</h3>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <label>الاسم بالكامل</label>
+                            <p id="info-fullname"></p>
+                        </div>
+                        <div class="info-item">
+                            <label>البريد الإلكتروني</label>
+                            <p id="info-email"></p>
+                        </div>
+                        <div class="info-item">
+                            <label>رقم الهاتف</label>
+                            <p id="info-phone"></p>
+                        </div>
+                        <div class="info-item">
+                            <label>البلد / المدينة</label>
+                            <p id="info-location"></p>
+                        </div>
+                    </div>
+                    <button type="button" class="btn-primary" id="openEditBtn">
+                        <i class="fa-solid fa-pen-to-square"></i> تعديل البيانات
+                    </button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- النافذة المنبثقة للتعديل -->
+    <div class="modal" id="editModal">
+        <div class="modal-content">
+            <h2 class="modal-title">تعديل البيانات الشخصية</h2>
+            <form id="editForm">
+                <div class="form-group">
+                    <label>أو اختر صورة من جهازك</label>
+                    <input type="file" id="edit-avatar-file" accept="image/*">
+                </div>
+                <div class="form-group">
+                    <label>الاسم بالكامل</label>
+                    <input type="text" id="edit-name" required>
+                </div>
+                <div class="form-group">
+                    <label>البريد الإلكتروني</label>
+                    <input type="email" id="edit-email" required>
+                </div>
+                <div class="form-group">
+                    <label>رقم الهاتف</label>
+                    <input type="text" id="edit-phone" required>
+                </div>
+                <div class="form-group">
+                    <label>البلد / المدينة</label>
+                    <input type="text" id="edit-location" required>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="filter-btn" id="cancelEditBtn">إلغاء</button>
+                    <button type="submit" class="btn-primary save-btn">حفظ التغييرات</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    
+    <script src="../js/profil.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>  رحلات الطيران >(Flights)</title>
+    <link rel="stylesheet" href="../style/sara.css">
+    <link rel="stylesheet" href="../style/nav.css">
+</head>
+<body>
+<!-- داخل <head> -->
+
+<!-- أول شيء داخل <body> -->
+<div id="rafiq-nav-root"></div>
+
+<!-- آخر <body> -->
+<script src="../js/nav.js"></script>
+
+<link rel="stylesheet" href="../style/nav.css">
+<script src="../js/nav.js" defer></script>
+
+<h1>(رحلات الطيران)Flights</h1>
+<h2>اضافه بحث</h2>
+<form>
+ <table>من:</table><br>
+ <intput type="text"><br>
+
+    <table>الي:</table><br>
+    <table>تاريخ السفر:</table>
+    <input type="date"><br>
+    <button type="submit">بحث</button>
+    <from>
+
+    <hr>
+    
+        <h2> عرض رحلات الطيران</h2>
+        <form>
+            <label>من مدينة:</label><br>
+            <input type="text" placeholder="مثال: القاهرة"><br><br>
+
+            <label>إلى مدينة:</label><br>
+            <input type="text" placeholder="من السعوديه"><br><br>
+
+            <label>تاريخ السفر:</label><br>
+            <input type="date"></form>
+
+            <button type="submit">بحث عن الرحلات</button>
+        </form>
+    </section>
+
+    <hr>
+    <section>
+        <h2> قائمة الرحلات والمواعيد والأسعار</h2>
+        
+        <table border="1" cellpadding="10" cellspacing="0" width="100%">
+            <thead>
+                <tr>
+                    <th>رقم الرحلة</th>
+                    <th>خط السير</th>
+                    <th>المواعيد</th>
+                    <th>السعر</th>
+                    <th>التفاصيل</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>MS-777</td>
+                    <td>القاهرة ⟵ السعوديه</td>
+                    <td>المغادرة: 08:00 ص<br>الوصول: 01:00 ظ</td>
+                    <td>8,500 جنيه</td>
+                    <td><a href="#details">عرض</a></td>
+                </tr>
+                <tr>
+                    <td>SV-320</td>
+                    <td>القاهرة ⟵ الرياض</td>
+                    <td>المغادرة: 02:30 ظ<br>الوصول: 05:45 م</td>
+                    <td>3,800 جنيه</td>
+                    <td><a href="#details">عرض</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="details">
+        <h2> تفاصيل الرحلة المختارة</h2>
+        
+        <fieldset>
+            <legend><b>بيانات الرحلة MS-777</b></legend>
+            <p><b>شركة الطيران:</b> مصر للطيران</p>
+            <p><b>تاريخ الرحلة:</b> 15 نوفمبر 2026</p>
+            <p><b>الوزن المسموح:</b> 23 كجم حقائب + 7 كجم حقيبة يد</p>
+            <p><b>السعر الإجمالي:</b> 4,500 جنيه مصري</p>
+            <br>
+            <button type="button">تأكيد حجز الرحلة الآن</button>
+        </fieldset>
+        <script src="../js/flights.js"></script>
+</body>
+</html>

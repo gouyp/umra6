@@ -1,0 +1,310 @@
+/* ==========================================================
+   contact.css — صفحة "تواصل معنا" | رفيق العمرة
+   المسؤول: يوسف عبدالنبي
+   ========================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap");
+
+:root {
+  --navy: #0B172A;
+  --royal: #12304A;
+  --gold: #D9AD70;
+  --pearl: #F8F5EF;
+  --gray: #E5E7EB;
+}
+
+body {
+  margin: 0;
+  background: var(--pearl);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+
+/* ---------- 1) المتغيرات (الألوان والخطوط) ---------- */
+:root {
+  --navy: #0B172A;          /* Midnight Navy  – اللون الأساسي */
+  --royal: #12304A;         /* Deep Royal Blue */
+  --gold: #D9AD70;          /* Champagne Gold – الأزرار والتفاصيل */
+  --gold-dark: #C4964F;     /* درجة أغمق للذهبي (hover) */
+  --pearl: #F8F5EF;         /* Pearl White – خلفية الصفحات */
+  --gray: #E5E7EB;          /* Soft Gray */
+  --white: #FFFFFF;
+  --text: #2B3646;
+  --text-muted: #566174;
+  --danger: #B3261E;        /* رسائل الخطأ */
+  --success: #2E7D5B;       /* حقل صحيح */
+
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(11, 23, 42, 0.08);
+
+  --font-heading: "Amiri", "Traditional Arabic", serif;
+  --font-body: "Cairo", "Segoe UI", Tahoma, sans-serif;
+}
+
+/* ---------- 2) الأساسيات ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--pearl);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.8;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--font-heading);
+  color: var(--navy);
+  line-height: 1.4;
+}
+
+p {
+  margin: 0;
+}
+
+.container {
+  width: min(100% - 2rem, 1100px);
+  margin-inline: auto;
+  padding-block: 2.5rem 4rem;
+}
+
+/* ---------- 3) رأس الصفحة (Page Header) ---------- */
+.page-header {
+  padding: 3.5rem 1.5rem;
+  margin-bottom: 2.5rem;
+  text-align: center;
+  color: var(--pearl);
+  border-radius: 24px;
+  background:
+    repeating-linear-gradient(45deg, rgba(217, 173, 112, 0.08) 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(-45deg, rgba(217, 173, 112, 0.08) 0 1px, transparent 1px 28px),
+    linear-gradient(135deg, var(--navy), var(--royal));
+}
+
+.page-header h1 {
+  color: var(--pearl);
+  font-size: clamp(2.4rem, 6vw, 3.4rem);
+  font-weight: 700;
+}
+
+.page-header h1::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 3px;
+  margin: 0.9rem auto 0;
+  background-color: var(--gold);
+  border-radius: 2px;
+}
+
+.page-header p {
+  margin-top: 1rem;
+  color: var(--gray);
+  font-size: 1.1rem;
+}
+
+/* ---------- 4) تقسيم الصفحة (الفورم + معلومات التواصل) ---------- */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* ---------- 5) نموذج التواصل ---------- */
+.contact-form {
+  padding: 2.25rem;
+  background-color: var(--white);
+  border: 1px solid var(--gray);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--navy);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font: inherit;
+  color: var(--text);
+  background-color: var(--pearl);
+  border: 1.5px solid var(--gray);
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.form-group ::placeholder {
+  color: #8A94A3;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  background-color: var(--white);
+  border-color: var(--gold);
+  box-shadow: 0 0 0 4px rgba(217, 173, 112, 0.25);
+}
+
+.form-group textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* سهم القائمة المنسدلة (على اليسار لأن الصفحة RTL) */
+.form-group select {
+  padding-left: 2.5rem;
+  appearance: none;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230B172A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: left 1rem center;
+}
+
+/* ---------- 6) رسائل الأخطاء (جاهزة لـ JavaScript) ---------- */
+.error {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--danger);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.error:empty {
+  display: none;
+}
+
+/* الـ JS يضيف الكلاس invalid أو valid على .form-group */
+.form-group.invalid input,
+.form-group.invalid select,
+.form-group.invalid textarea {
+  background-color: #FDF3F2;
+  border-color: var(--danger);
+}
+
+.form-group.invalid input:focus,
+.form-group.invalid select:focus,
+.form-group.invalid textarea:focus {
+  box-shadow: 0 0 0 4px rgba(179, 38, 30, 0.15);
+}
+
+.form-group.valid input,
+.form-group.valid select,
+.form-group.valid textarea {
+  border-color: var(--success);
+}
+
+/* ---------- 7) الزر ---------- */
+.btn {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.95rem 2rem;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy);
+  background-color: var(--gold);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background-color: var(--gold-dark);
+  box-shadow: 0 8px 20px rgba(217, 173, 112, 0.4);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 3px;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---------- 8) معلومات التواصل والخريطة ---------- */
+.contact-info {
+  padding: 2rem;
+  color: var(--gray);
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, var(--navy), var(--royal));
+}
+
+.contact-info h3 {
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  color: var(--gold);
+  font-size: 1.7rem;
+  border-bottom: 1px solid rgba(217, 173, 112, 0.35);
+}
+
+.contact-info p {
+  padding-block: 0.6rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.contact-info p:last-of-type {
+  border-bottom: 0;
+}
+
+.contact-info iframe {
+  display: block;
+  width: 100%;
+  height: 260px;
+  margin-top: 1.25rem;
+  border: 0;
+  border-radius: 10px;
+}
+
+/* ---------- 9) التجاوب مع الموبايل ---------- */
+@media (max-width: 900px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 2.5rem 1rem;
+    border-radius: 18px;
+  }
+
+  .contact-form,
+  .contact-info {
+    padding: 1.5rem;
+  }
+}
+
+/* ---------- 10) احترام إعدادات تقليل الحركة ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

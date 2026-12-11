@@ -1,0 +1,274 @@
+/* ألوان رفيق العمرة */
+
+ nav {
+    display: flex;
+  }
+   nav ul , nav ul a{
+    list-style: none;
+    display: flex;
+    margin-right:20px ;
+   }
+:root {
+    --navy: #0B172A;
+    --blue: #12304A;
+    --gold: #D9AD70;
+    --white: #F8F5EF;
+    --gray: #E5E7EB;
+}
+
+/* تنسيق عام */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--white);
+    color: var(--navy);
+    font-family: Arial, Tahoma, sans-serif;
+}
+
+
+/* الصورة الرئيسية */
+
+.hero {
+    min-height: 350px;
+    background-image:
+        linear-gradient(rgba(11,23,42,.35), rgba(11,23,42,.35)),
+        url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1500&q=85");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+}
+
+.hero-title {
+    background: var(--white);
+    border: 2px solid var(--gold);
+    border-radius: 20px;
+    padding: 25px 35px;
+}
+
+.hero-title h1 {
+    direction: ltr;
+    font-size: 42px;
+    margin: 0;
+    color: var(--navy);
+}
+
+.hero-title h2 {
+    font-size: 30px;
+    color: var(--blue);
+}
+
+.hero-title p {
+    color: var(--blue);
+}
+
+/* محتوى الصفحة */
+
+.container {
+    width: 94%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+/* الكروت */
+
+.card {
+    background: var(--white);
+    padding: 28px;
+    margin-bottom: 25px;
+    border: 1px solid var(--gray);
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(11,23,42,.12);
+}
+
+/* العناوين */
+
+.section-title {
+    color: var(--navy);
+    border-right: 8px solid var(--gold);
+    padding-right: 15px;
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+
+/* البحث */
+
+.search-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--blue);
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--gray);
+    border-radius: 12px;
+    background: #FFFFFF;
+    color: var(--navy);
+    font-size: 17px;
+}
+
+input:focus {
+    outline: 2px solid var(--gold);
+}
+
+.date-field {
+    grid-column: 1 / -1;
+}
+
+/* الأزرار */
+
+button {
+    background: var(--gold);
+    color: var(--navy);
+    border: 2px solid var(--gold);
+    border-radius: 30px;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--navy);
+    color: var(--gold);
+}
+
+/* جدول الرحلات */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 17px;
+}
+
+th {
+    background: var(--navy);
+    color: var(--gold);
+    padding: 18px 10px;
+}
+
+td {
+    border: 1px solid var(--gray);
+    padding: 18px 10px;
+    color: var(--blue);
+}
+
+tbody tr:nth-child(even) {
+    background: var(--gray);
+}
+
+td a {
+    color: var(--blue);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+td a:hover {
+    color: var(--gold);
+}
+
+/* صورة الرحلة */
+
+.flight-photo {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border: 3px solid var(--gold);
+    border-radius: 20px;
+}
+
+/* تفاصيل الرحلة */
+
+.details-box {
+    background: var(--white);
+    border: 2px solid var(--gold);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 25px;
+    font-size: 19px;
+    line-height: 2;
+}
+
+.details-box h3 {
+    color: var(--blue);
+}
+
+.confirm-button {
+    display: block;
+    margin: 25px auto 0;
+}
+
+/* نهاية الصفحة */
+
+footer {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+}
+
+footer h3 {
+    color: var(--gold);
+}
+
+/* الموبايل */
+
+@media (max-width: 650px) {
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero {
+        min-height: 260px;
+    }
+
+    .search-form {
+        grid-template-columns: 1fr;
+    }
+
+    .date-field {
+        grid-column: auto;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    table {
+        min-width: 650px;
+    }
+
+    .flight-photo {
+        height: 250px;
+    }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رفيق العمرة - الحجوزات</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">    
+    <link rel="stylesheet" href="../style/reservations.css">
+    <link rel="stylesheet" href="../style/nav.css">
+</head>
+<body>
+<!-- داخل <head> -->
+
+<!-- أول شيء داخل <body> -->
+<div id="rafiq-nav-root"></div>
+
+<!-- آخر <body> -->
+<script src="../js/nav.js"></script>
+
+<link rel="stylesheet" href="../style/nav.css">
+<script src="../js/nav.js" defer></script>
+    <main class="main-content">
+        <section id="bookings" class="page-section active">
+            <h1 class="header-title">حجوزات الطيران والفنادق</h1>
+            
+            <div class="controls-bar">
+                <input type="text" class="search-input" id="search-box" placeholder="ابحث عن وجهة، فندق أو رقم حجز..." onkeyup="filterBookings()">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="setFilter('all', this)">الكل</button>
+                    <button class="filter-btn" onclick="setFilter('flight', this)">طيران</button>
+                    <button class="filter-btn" onclick="setFilter('hotel', this)">فنادق</button>
+                </div>
+            </div>
+
+            <div id="bookings-list">
+            
+            </div>
+        </section>
+    </main>
+    <script src="../js/Reservations.js">
+    </script>
+</body>
+</html>
